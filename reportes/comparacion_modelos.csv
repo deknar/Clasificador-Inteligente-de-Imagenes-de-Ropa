@@ -1,0 +1,3 @@
+modelo,mejor_epoch,val_accuracy,accuracy,precision,recall,f1
+Densa,15,0.888,0.8909,0.8899,0.8909,0.8896
+CNN,15,0.9218,0.9236,0.9237,0.9236,0.9227

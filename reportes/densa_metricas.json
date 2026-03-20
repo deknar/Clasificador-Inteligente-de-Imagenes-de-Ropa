@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.8909,
+  "precision": 0.8899,
+  "recall": 0.8909,
+  "f1": 0.8896,
+  "modelo": "Densa",
+  "mejor_epoch": 15,
+  "val_accuracy": 0.888
+}
