@@ -19,7 +19,7 @@ Construir un prototipo funcional en Python que compare una red neuronal densa y 
 
 Se utiliza Fashion-MNIST, un dataset de 70,000 imagenes en escala de grises de 28x28 pixeles, repartidas en 10 categorias de prendas de vestir.
 
-Los datos se leen desde la carpeta `data/` en formato CSV:
+El dataset se puede descargar desde [Kaggle](https://www.kaggle.com/datasets/zalando-research/fashionmnist) y debe colocarse en una carpeta `data/` en formato CSV:
 
 - `data/fashion-mnist_train.csv` (60,000 muestras)
 - `data/fashion-mnist_test.csv` (10,000 muestras)
